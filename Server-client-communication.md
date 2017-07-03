@@ -1,10 +1,10 @@
 **GET /next_word**
-
+```json
 response: {
     "progress": {
-        "current": 5
+        "current": 5,
         "final": 10
-    }
+    },
     "word_id": 6261,
     "word": "banana",
     "pics_array":[
@@ -25,20 +25,24 @@ response: {
         "pic_id": 215
     }]
 }
+```
 
 **POST /check_answer/<word_id>/**
 
+```json
 body: { 
     "pic_id" : 6261 
 }
+```
 
+```json
 response: {
     "progress": {
-        "current": 5
+        "current": 5,
         "final": 10
-    }
+    },
     "picture": "/media/1561.png",
     "word": "banana",
     "correct": true
 }
- 
+```
