@@ -5,8 +5,10 @@ response: {
         "current": 5,
         "final": 10
     },
-    "word_id": 6261,
-    "word": "banana",
+    "word": {
+        "word_id": 6261,
+        "word_string": "banana"
+    },
     "pics_array":[
     {
         "url": "/media/6216.png",
