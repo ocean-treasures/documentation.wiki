@@ -1,49 +1,45 @@
-**GET /next_word**
+**GET /word**
 ```json
 response: {
     "progress": {
         "current": 5,
-        "final": 10
+        "max": 10
     },
-    "word": {
-        "word_id": 6261,
-        "word_string": "banana"
-    },
-    "pics_array":[
+    "word" {
+        "id": 6261,
+        "word": "banana"
+    }
+    "pictures":[
     {
         "url": "/media/6216.png",
-        "pic_id": 4
+        "id": 4
     },
     {
         "url": "/media/6414.png",
-          "pic_id": 16
+         "id": 16
     },
     {
         "url": "/media/1615.png",
-        "pic_id": 75
+        "id": 75
     },
     {
         "url": "/media/6215.png",
-        "pic_id": 215
+        "id": 215
     }]
 }
 ```
 
-**POST /check_answer/<word_id>/**
+**POST /check_answer/**
 
 ```json
 body: { 
+    "word_id" : 14,
     "pic_id" : 6261 
 }
 ```
 
 ```json
 response: {
-    "progress": {
-        "current": 5,
-        "final": 10
-    },
-    "picture": "/media/1561.png",
     "word": "banana",
     "correct": true
 }
