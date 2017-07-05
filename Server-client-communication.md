@@ -5,7 +5,7 @@ response: {
         "current": 5,
         "max": 10
     },
-    "word" {
+    "word": {
         "id": 6261,
         "word": "banana"
     }
