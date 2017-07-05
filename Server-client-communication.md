@@ -33,8 +33,8 @@ response: {
 
 ```json
 body: { 
-    "word_id" : 14,
-    "pic_id" : 6261 
+    "word_id" : 4,
+    "pic_id" : 4
 }
 ```
 
