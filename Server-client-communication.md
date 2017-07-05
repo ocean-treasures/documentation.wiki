@@ -8,7 +8,7 @@ response: {
     "word": {
         "id": 6261,
         "word": "banana"
-    }
+    },
     "pictures":[
     {
         "url": "/media/6216.png",
