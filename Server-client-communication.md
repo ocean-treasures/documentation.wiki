@@ -6,7 +6,7 @@ response: {
         "max": 10
     },
     "word": {
-        "id": 6261,
+        "id": 4,
         "word": "banana"
     },
     "pictures":[
