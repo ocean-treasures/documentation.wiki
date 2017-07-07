@@ -41,6 +41,10 @@ body: {
 ```json
 response: {
     "word": "banana",
-    "correct": true
+    "correct": true,
+    "progress": {
+        "current": 5,
+        "max": 10
+    }
 }
 ```
